@@ -1,32 +1,129 @@
-# Prerequisites
-*.d
+# =========================
+# General build artifacts
+# =========================
+build/
+bin/
+dist/
+out/
+target/
+tmp/
+temp/
 
-# Compiled Object files
-*.slo
-*.lo
+# =========================
+# C / C++ (GCC, G++, Clang)
+# =========================
 *.o
 *.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
+*.lo
 *.la
 *.a
 *.lib
-
-# Executables
+*.so
+*.dylib
+*.dll
 *.exe
 *.out
 *.app
+*.i*
+*.ii
+*.s
+*.su
+*.d
+*.gcno
+*.gcda
+*.gcov
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Debug / profiling
+*.dSYM/
+*.prof
+*.profraw
+*.profdata
+
+# =========================
+# MSVC / Visual Studio
+# =========================
+.vs/
+*.vcxproj.user
+*.vcxproj.filters
+*.sln.docstates
+*.pdb
+*.ilk
+*.idb
+*.ipdb
+*.iobj
+*.tlog
+*.lastbuildstate
+
+# =========================
+# CMake
+# =========================
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+
+# =========================
+# Code::Blocks / Dev-C++ / misc IDE files
+# =========================
+*.layout
+*.depend
+
+# =========================
+# Rust
+# =========================
+target/
+Cargo.lock
+
+# Nếu là ứng dụng cuối cùng thì thường ignore Cargo.lock
+# Nếu là thư viện thì có thể giữ lại Cargo.lock tùy nhu cầu
+
+# =========================
+# Go
+# =========================
+*.test
+*.cover
+coverage.out
+vendor/
+
+# File binary Go build ra thường có tên tùy ý,
+# nên bạn nên build vào thư mục bin/ để dễ ignore
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.python-version
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Editors
+# =========================
+.vscode/
+.idea/
